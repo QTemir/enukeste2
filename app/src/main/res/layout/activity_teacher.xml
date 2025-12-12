@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Заголовок -->
+        <TextView
+            android:id="@+id/tvTeacherTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Расписание преподавателя"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:paddingBottom="12dp" />
+
+        <!-- Инфо о преподавателе / кафедре -->
+        <TextView
+            android:id="@+id/tvTeacherInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Кафедра: Информационные системы"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:paddingBottom="16dp" />
+
+        <!-- Таблица расписания -->
+        <TableLayout
+            android:id="@+id/tableTeacherSchedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2,3,4">
+
+            <!-- Шапка таблицы -->
+            <TableRow
+                android:padding="8dp"
+                android:background="#E0E0E0">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="День"
+                    android:textStyle="bold"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Время"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Группа"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Дисциплина"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ауд."
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:paddingLeft="4dp" />
+            </TableRow>
+
+            <!-- Пример одной строки (потом будем заполнять из кода) -->
+            <TableRow
+                android:padding="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Пн" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="08:00–08:50"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ИС-23-1"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Управление IT-проектами"
+                    android:paddingLeft="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1136"
+                    android:paddingLeft="4dp" />
+            </TableRow>
+
+        </TableLayout>
+
+        <!-- Подсказка снизу -->
+        <TextView
+            android:id="@+id/tvTeacherHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Позже здесь будет автоматическое заполнение расписания из базы."
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:paddingTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

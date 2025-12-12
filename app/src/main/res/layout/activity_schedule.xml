@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ENUkeste"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"
+            android:textColor="#B71C1C"/>
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Расписание (Понедельник — Суббота)"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnFindFreeRooms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Показать свободные аудитории (пример)"
+            android:layout_gravity="center_horizontal"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TableLayout
+            android:id="@+id/tableSchedule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1,2,3,4"
+            android:shrinkColumns="0" />
+
+        <TextView
+            android:id="@+id/tvHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Подсказка: позже можно подключить импорт из Excel/Firebase и фильтрацию по группе/преподавателю."
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:paddingTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

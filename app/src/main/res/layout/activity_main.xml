@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#8B0000">
+
+    <!-- Заголовок ENUkeste СВЕРХУ -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ENUkeste"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:paddingTop="40dp"
+        android:paddingBottom="20dp" />
+
+    <!-- Центральный блок с кнопками -->
+    <LinearLayout
+        android:id="@+id/center_block"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Я — студент"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_student"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Войти как студент"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#8B0000"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Я — преподаватель"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_teacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Войти как преподаватель"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#8B0000" />
+
+    </LinearLayout>
+
+</RelativeLayout>

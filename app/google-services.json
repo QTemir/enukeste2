@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55552243798",
+    "project_id": "enukeste",
+    "storage_bucket": "enukeste.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55552243798:android:b2bdf6e53ddd8a4b2ea3f7",
+        "android_client_info": {
+          "package_name": "com.example.enukeste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZz7yq0rlbSwwup21QJrQNN_oAk3NMPqM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
